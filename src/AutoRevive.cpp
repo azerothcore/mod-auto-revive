@@ -3,6 +3,7 @@
 #include "Configuration/Config.h"
 #include "Player.h"
 #include "ScriptMgr.h"
+#include "WorldSession.h"
 
 uint32 TimeCheck_AutoRevive = 0;
 
